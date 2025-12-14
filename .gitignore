@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+!.streamlit/config.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Local Data (Privacy)
+data/users.csv
+data/food_logs.csv
+# Keep nilai-gizi.csv as it is the seed database
+
+# OS
+.DS_Store
+Thumbs.db
