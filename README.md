@@ -1,3 +1,9 @@
+# Mata Kuliah: Proyek Pengembangan Sistem Cerdas
+Nama : Hamim Faiz Mahbub <br>
+Nim  : 22106050080
+
+Nama : Zhafran Pradistyatama Kuncoro <br>
+Nim  : 22106050089
 # 🌿 Health Tracker
 
 Health Tracker adalah aplikasi pemantau kesehatan dan nutrisi berbasis AI yang dibangun menggunakan Python dan Streamlit. Aplikasi ini membantu pengguna mencatat makanan harian, memantau asupan nutrisi, dan mendapatkan analisis risiko kesehatan personal.
